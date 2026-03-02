@@ -1,3 +1,4 @@
+// Developed by Shivam Gawade
 import { CyberCard } from '@/components/cyber/CyberCard';
 import { User, GraduationCap, Cpu, Globe } from 'lucide-react';
 

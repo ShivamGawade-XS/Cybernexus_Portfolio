@@ -1,10 +1,10 @@
+// Developed by Shivam Gawade
 import { Button } from '@/components/ui/button';
-import { Terminal as TerminalIcon, Github, Linkedin, Mail, ExternalLink } from 'lucide-react';
+import { Terminal as TerminalIcon, Github, Linkedin, Mail } from 'lucide-react';
 
 export const Hero = () => {
   return (
     <section className="relative min-h-screen flex items-center justify-center pt-20 px-6 overflow-hidden">
-      {/* Background elements */}
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(153,51,204,0.1),transparent_70%)]" />
       
       <div className="container max-w-6xl relative z-10">
@@ -12,7 +12,7 @@ export const Hero = () => {
           <div className="lg:col-span-8 space-y-8">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-primary/30 bg-primary/10 text-primary text-xs font-code uppercase tracking-widest animate-pulse">
               <span className="w-2 h-2 rounded-full bg-primary" />
-              Access Granted: ID_SHIVAM_GAWADE
+              AUTHENTICATION_SUCCESS: SHIVAM_GAWADE
             </div>
             
             <h1 className="text-6xl md:text-8xl font-bold leading-tight">
@@ -25,7 +25,7 @@ export const Hero = () => {
               Electronics & Computer Engineering Student | Founder of <span className="text-foreground font-semibold">CodeHive</span> & <span className="text-foreground font-semibold">The Matrix Prime</span>.
               <br />
               <span className="text-sm font-code opacity-70 mt-4 block">
-                {'>'} Initializing skills: Cybersecurity, AI, Web Dev...
+                {'>'} Initializing components: Cybersecurity, Neural Networks, Advanced Web Architecture...
               </span>
             </p>
             

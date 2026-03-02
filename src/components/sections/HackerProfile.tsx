@@ -1,3 +1,4 @@
+// Developed by Shivam Gawade
 "use client";
 
 import { useState } from 'react';
@@ -6,7 +7,7 @@ import { Terminal } from '@/components/cyber/Terminal';
 import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
-import { Brain, Command, Play, RotateCcw } from 'lucide-react';
+import { Command, Play, RotateCcw, Activity } from 'lucide-react';
 
 export const HackerProfile = () => {
   const [area, setArea] = useState('');
@@ -35,18 +36,18 @@ export const HackerProfile = () => {
     <section className="py-24 px-6 bg-black/40" id="hacker-profile">
       <div className="container max-w-5xl">
         <div className="text-center mb-16 space-y-4">
-          <h2 className="text-4xl font-bold">HACKER_PROFILE_GENERATOR</h2>
+          <h2 className="text-4xl font-bold uppercase tracking-tighter">Skillset Alignment Matrix</h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            Input your parameters to analyze Shivam's skillset alignment with your specific mission requirements.
+            Input parameters to evaluate system synchronization with specific mission requirements.
           </p>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           <div className="lg:col-span-5 space-y-6 bg-card/30 p-8 border border-white/5 rounded-none">
             <div className="space-y-2">
-              <label className="text-xs font-code uppercase tracking-widest text-primary/70">Target Project Area</label>
+              <label className="text-xs font-code uppercase tracking-widest text-primary/70">Target Domain</label>
               <Input 
-                placeholder="e.g. Cybersecurity Audit, AI Chatbot..." 
+                placeholder="e.g. Cybersecurity Audit, Fullstack Dev..." 
                 className="bg-black/50 border-white/10 rounded-none h-12 font-code"
                 value={area}
                 onChange={(e) => setArea(e.target.value)}
@@ -54,7 +55,7 @@ export const HackerProfile = () => {
             </div>
 
             <div className="space-y-2">
-              <label className="text-xs font-code uppercase tracking-widest text-primary/70">Collaboration Protocol</label>
+              <label className="text-xs font-code uppercase tracking-widest text-primary/70">Operation Protocol</label>
               <Select value={type} onValueChange={setType}>
                 <SelectTrigger className="bg-black/50 border-white/10 rounded-none h-12 font-code">
                   <SelectValue placeholder="Select type" />
@@ -73,17 +74,17 @@ export const HackerProfile = () => {
               onClick={handleGenerate}
               disabled={loading || !area}
             >
-              {loading ? "PROCESSING..." : "RUN_ALIGNMENT_PROTOCOL"} <Play className="w-4 h-4 fill-current" />
+              {loading ? "CALCULATING..." : "RUN_ALIGNMENT_PROTOCOL"} <Play className="w-4 h-4 fill-current" />
             </Button>
             
             <div className="pt-4 flex items-center gap-4 text-xs font-code text-muted-foreground">
-              <Brain className="w-4 h-4" />
-              <span>POWERED BY GENKIT AI_CORE</span>
+              <Activity className="w-4 h-4 text-primary" />
+              <span>CORE_ENGINE: ACTIVE</span>
             </div>
           </div>
 
           <div className="lg:col-span-7">
-            <Terminal title="REPORT_OUTPUT: ALIGNMENT_MATRIX" className="h-[500px]">
+            <Terminal title="REPORT_OUTPUT: ALIGNMENT_DATA" className="h-[500px]">
               {report ? (
                 <div className="whitespace-pre-wrap animate-in fade-in duration-1000">
                   {report}
@@ -91,7 +92,7 @@ export const HackerProfile = () => {
               ) : (
                 <div className="flex flex-col items-center justify-center h-full text-primary/30 opacity-50 space-y-4">
                   <Command className="w-12 h-12" />
-                  <p className="font-code text-xs uppercase tracking-[0.2em]">System idle. Waiting for input parameters...</p>
+                  <p className="font-code text-xs uppercase tracking-[0.2em]">System idle. Awaiting mission parameters...</p>
                 </div>
               )}
             </Terminal>

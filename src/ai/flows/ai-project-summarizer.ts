@@ -1,10 +1,7 @@
+// Developed by Shivam Gawade
 'use server';
 /**
- * @fileOverview A Genkit flow for generating AI-powered "mission briefing" summaries for projects.
- *
- * - summarizeProject - A function that generates a mission briefing for a given project.
- * - ProjectSummarizerInput - The input type for the summarizeProject function.
- * - ProjectSummarizerOutput - The return type for the summarizeProject function.
+ * @fileOverview A logic engine for generating specialized project briefings.
  */
 
 import {ai} from '@/ai/genkit';
@@ -31,12 +28,13 @@ const projectSummarizerPrompt = ai.definePrompt({
   name: 'projectSummarizerPrompt',
   input: {schema: ProjectSummarizerInputSchema},
   output: {schema: ProjectSummarizerOutputSchema},
-  prompt: `You are a cybernetic intelligence tasked with distilling complex technical projects into concise, high-impact 'mission briefings'. Your output should be in a cyberpunk, professional, and aesthetic tone, suitable for a cutting-edge digital portfolio. Focus on the project's purpose, Shivam Gawade's contribution, and its key impact. The summary should be approximately 3-4 sentences.
+  prompt: `You are a specialized digital intelligence. Distill the following technical project into a high-impact 'mission briefing'. Use a professional, futuristic, and aesthetic tone. Focus on the core objective, Shivam Gawade's specific engineering contribution, and the final impact. Keep it to 3-4 sentences.
 
 Project Name: {{{name}}}
 Project Description: {{{description}}}
 Skills Used: {{#each skillsUsed}}{{{this}}}{{#unless @last}}, {{/unless}}{{/each}}
-Shivam Gawade's Role: {{{role}}}`,
+Engineer: Shivam Gawade
+Role: {{{role}}}`,
 });
 
 const projectSummarizerFlow = ai.defineFlow(

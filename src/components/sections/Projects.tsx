@@ -1,10 +1,11 @@
+// Developed by Shivam Gawade
 "use client";
 
 import { useState } from 'react';
 import { CyberCard } from '@/components/cyber/CyberCard';
 import { summarizeProject } from '@/ai/flows/ai-project-summarizer';
 import { Button } from '@/components/ui/button';
-import { Sparkles, Terminal, Code2, Layers } from 'lucide-react';
+import { Sparkles, Terminal, Code2 } from 'lucide-react';
 
 const PROJECTS = [
   {
@@ -54,7 +55,7 @@ export const Projects = () => {
       });
       setSummaries(prev => ({ ...prev, [project.name]: result.missionBriefing }));
     } catch (error) {
-      console.error("AI Summarizer Error:", error);
+      console.error("Summarizer Error:", error);
     } finally {
       setLoading(null);
     }
@@ -102,7 +103,7 @@ export const Projects = () => {
                 <div className="mb-6 p-3 bg-primary/5 border-l-2 border-primary font-code text-[11px] text-primary leading-relaxed animate-in fade-in slide-in-from-left-2">
                   <div className="flex items-center gap-1 mb-1 opacity-70">
                     <Sparkles className="w-3 h-3" />
-                    <span>AI_MISSION_BRIEFING:</span>
+                    <span>MISSION_BRIEFING:</span>
                   </div>
                   {summaries[project.name]}
                 </div>
@@ -114,7 +115,7 @@ export const Projects = () => {
                   size="sm" 
                   className="mb-6 border-primary/30 text-primary hover:bg-primary/10 gap-2 font-code text-[10px]"
                 >
-                  {loading === project.name ? "PROCESSING..." : "GENERATE_MISSION_BRIEFING"}
+                  {loading === project.name ? "PROCESSING..." : "GENERATE_BRIEFING"}
                   <Sparkles className="w-3 h-3" />
                 </Button>
               )}
