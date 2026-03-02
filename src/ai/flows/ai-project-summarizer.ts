@@ -11,7 +11,7 @@ const ProjectSummarizerInputSchema = z.object({
   name: z.string().describe('The name of the project.'),
   description: z.string().describe('A detailed description of the project, including its goals, implementation, and outcomes.'),
   skillsUsed: z.array(z.string()).describe('A list of technical skills and tools utilized in the project.'),
-  role: z.string().describe('Shivam Gawade\u0027s role and contribution to the project.'),
+  role: z.string().describe('Shivam Gawade\'s role and contribution to the project.'),
 });
 export type ProjectSummarizerInput = z.infer<typeof ProjectSummarizerInputSchema>;
 

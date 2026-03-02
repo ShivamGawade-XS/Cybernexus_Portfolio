@@ -1,5 +1,12 @@
-# Firebase Studio
+# CyberNexus Portfolio - Shivam Gawade
 
-This is a NextJS starter in Firebase Studio.
+Professional portfolio of Shivam Gawade, Electronics & Computer Engineering Student and Tech Community Founder.
 
-To get started, take a look at src/app/page.tsx.
+## Features
+- Cyberpunk Terminal Aesthetic
+- AI-Powered Project Mission Briefings
+- Skill Alignment Matrix (GenAI)
+- Experience & Operations Logs
+- Credentials Archive
+
+Developed by Shivam Gawade.
