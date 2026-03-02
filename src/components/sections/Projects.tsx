@@ -55,7 +55,7 @@ export const Projects = () => {
       });
       setSummaries(prev => ({ ...prev, [project.name]: result.missionBriefing }));
     } catch (error) {
-      console.error("Summarizer Error:", error);
+      console.error("Analysis Error:", error);
     } finally {
       setLoading(null);
     }
@@ -115,7 +115,7 @@ export const Projects = () => {
                   size="sm" 
                   className="mb-6 border-primary/30 text-primary hover:bg-primary/10 gap-2 font-code text-[10px]"
                 >
-                  {loading === project.name ? "PROCESSING..." : "GENERATE_BRIEFING"}
+                  {loading === project.name ? "PROCESSING..." : "EXTRACT_BRIEFING"}
                   <Sparkles className="w-3 h-3" />
                 </Button>
               )}
