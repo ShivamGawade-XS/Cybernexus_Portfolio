@@ -4,8 +4,8 @@ Professional portfolio of Shivam Gawade, Electronics & Computer Engineering Stud
 
 ## Features
 - Cyberpunk Terminal Aesthetic
-- AI-Powered Project Mission Briefings
-- Skill Alignment Matrix (GenAI)
+- Automated Project Mission Briefings
+- Skill Alignment Matrix (Heuristic Synchronization)
 - Experience & Operations Logs
 - Credentials Archive
 

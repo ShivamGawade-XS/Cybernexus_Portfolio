@@ -9,32 +9,32 @@ import { Sparkles, Terminal, Code2 } from 'lucide-react';
 
 const PROJECTS = [
   {
-    name: "AI-Powered Career Guidance Platform",
-    description: "Applied AI concepts to analyze user profiles and recommend career paths and job roles based on industry trends.",
-    skillsUsed: ["Artificial Intelligence (AI)", "Python", "Data Analytics"],
-    role: "Full-stack Developer & AI Lead",
+    name: "Career Guidance Intelligence System",
+    description: "Developed heuristic logic models to analyze user profiles and recommend career paths based on live industry telemetry.",
+    skillsUsed: ["Data Engineering", "Python", "Predictive Analytics"],
+    role: "System Architect & Logic Lead",
   },
   {
     name: "SCAS – Smart Classroom Attendance System",
-    description: "Web-based system focused on digital attendance management and interface design using PHP and MySQL.",
+    description: "Web-based protocol for digital attendance management and interface design using SQL-driven backends.",
     skillsUsed: ["HTML", "CSS", "JavaScript", "MySQL", "PHP"],
     role: "System Architect",
   },
   {
     name: "InvestPro – UI/UX Mini Project",
-    description: "Designed a complete investment platform interface using Figma, focusing on user experience and visual consistency.",
-    skillsUsed: ["FMA", "UI/UX", "Design Thinking"],
+    description: "Engineered a complete investment platform interface focusing on user experience ergonomics and visual consistency.",
+    skillsUsed: ["Figma", "UI/UX", "Design Thinking"],
     role: "UI/UX Designer",
   },
   {
     name: "3-Band Analog Audio Equalizer",
-    description: "Designed using LM324. Studied frequency response and analog signal processing concepts for high-fidelity audio.",
+    description: "Designed using LM324. Studied frequency response and analog signal processing for high-fidelity audio streams.",
     skillsUsed: ["Electronics", "KiCAD", "Analog Design"],
     role: "Electronics Engineer",
   },
   {
     name: "Smart Proximity Alert System",
-    description: "Arduino Uno-based system implementing sensor-based proximity detection with real-time alerts.",
+    description: "Arduino-based hardware implementation using sensor-based proximity detection with real-time feedback loops.",
     skillsUsed: ["Arduino", "C++", "Electronics"],
     role: "Embedded Systems Developer",
   }
